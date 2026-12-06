@@ -13,10 +13,10 @@ ventes (600 lignes). Les prix et les quantités maximales sont des
 hypothèses, pas des données de marché réelles.
 
 ## Contenu
-- `ventes.py` : génère les ventes et le fichier `ventes.csv`
-- `analyse.py` : analyse avec pandas et produit les graphiques
-- `*.png` : graphiques (top 5, CA par jour, catégories)
-
+- `ventes.ipynb` : notebook qui génère les ventes simulées, les analyse avec pandas et produit les graphiques
+- `ventes.csv` : les 600 lignes de ventes simulées
+- `*.png` : graphiques (top 5 produits, CA par jour, volume et CA par catégorie)
+  
 ## Résultats
 - CA total : 23,8 millions de FCFA sur 30 jours
 - Riz importé et poulet entier en tête (environ 4 millions chacun)
