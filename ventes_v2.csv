@@ -1,0 +1,601 @@
+jour,jour_semaine,produit,categorie,quantite,chiffre_affaire,cout_total,benefice
+1,lundi,Riz local 5kg,Céréales,40,100000,84000,16000
+1,lundi,Riz importé 5kg,Céréales,14,42000,37800,4200
+1,lundi,Lait UHT 1L,Produits laitiers,1,800,750,50
+1,lundi,Lait concentré sucré 400g,Produits laitiers,35,26250,22750,3500
+1,lundi,Huile végétale 1L,Huiles,31,37200,31000,6200
+1,lundi,Huile de palme 1L,Huiles,14,18200,15400,2800
+1,lundi,Huile d'arachide 1L,Huiles,17,27200,22100,5100
+1,lundi,Tomate fraîche 1kg,Légumes,3,2400,1800,600
+1,lundi,Poulet entier 1.5kg,Viandes,43,193500,172000,21500
+1,lundi,Haricot blanc 2kg,Légumineuses,23,55200,46000,9200
+1,lundi,Lait en poudre 0.4kg,Produits laitiers,34,102000,85000,17000
+1,lundi,Eau minérale 1.5L,Boissons,11,5500,4400,1100
+1,lundi,Jus de fruits 1L,Boissons,37,37000,29600,7400
+1,lundi,Gaz domestique 6kg,Energies,6,24000,22800,1200
+1,lundi,Papier toilette 4rouleaux,Hygiènes,1,1000,800,200
+1,lundi,Serviettes hygiéniques,Hygiènes,0,0,0,0
+1,lundi,Conserves importées(légumes...) boîte,Conserves,0,0,0,0
+1,lundi,Pain(baguette) pièce,Boulangerie,6,900,630,270
+1,lundi,Pain de mie 500g,Boulangerie,14,14000,12600,1400
+1,lundi,Biscuits paquet,Epicerie,16,8000,6400,1600
+2,mardi,Riz local 5kg,Céréales,38,95000,79800,15200
+2,mardi,Riz importé 5kg,Céréales,3,9000,8100,900
+2,mardi,Lait UHT 1L,Produits laitiers,35,28000,26250,1750
+2,mardi,Lait concentré sucré 400g,Produits laitiers,25,18750,16250,2500
+2,mardi,Huile végétale 1L,Huiles,69,82800,69000,13800
+2,mardi,Huile de palme 1L,Huiles,26,33800,28600,5200
+2,mardi,Huile d'arachide 1L,Huiles,28,44800,36400,8400
+2,mardi,Tomate fraîche 1kg,Légumes,14,11200,8400,2800
+2,mardi,Poulet entier 1.5kg,Viandes,37,166500,148000,18500
+2,mardi,Haricot blanc 2kg,Légumineuses,8,19200,16000,3200
+2,mardi,Lait en poudre 0.4kg,Produits laitiers,0,0,0,0
+2,mardi,Eau minérale 1.5L,Boissons,20,10000,8000,2000
+2,mardi,Jus de fruits 1L,Boissons,27,27000,21600,5400
+2,mardi,Gaz domestique 6kg,Energies,5,20000,19000,1000
+2,mardi,Papier toilette 4rouleaux,Hygiènes,8,8000,6400,1600
+2,mardi,Serviettes hygiéniques,Hygiènes,2,1400,1200,200
+2,mardi,Conserves importées(légumes...) boîte,Conserves,1,900,800,100
+2,mardi,Pain(baguette) pièce,Boulangerie,10,1500,1050,450
+2,mardi,Pain de mie 500g,Boulangerie,6,6000,5400,600
+2,mardi,Biscuits paquet,Epicerie,2,1000,800,200
+3,mercredi,Riz local 5kg,Céréales,24,60000,50400,9600
+3,mercredi,Riz importé 5kg,Céréales,12,36000,32400,3600
+3,mercredi,Lait UHT 1L,Produits laitiers,45,36000,33750,2250
+3,mercredi,Lait concentré sucré 400g,Produits laitiers,44,33000,28600,4400
+3,mercredi,Huile végétale 1L,Huiles,77,92400,77000,15400
+3,mercredi,Huile de palme 1L,Huiles,16,20800,17600,3200
+3,mercredi,Huile d'arachide 1L,Huiles,5,8000,6500,1500
+3,mercredi,Tomate fraîche 1kg,Légumes,14,11200,8400,2800
+3,mercredi,Poulet entier 1.5kg,Viandes,34,153000,136000,17000
+3,mercredi,Haricot blanc 2kg,Légumineuses,3,7200,6000,1200
+3,mercredi,Lait en poudre 0.4kg,Produits laitiers,24,72000,60000,12000
+3,mercredi,Eau minérale 1.5L,Boissons,10,5000,4000,1000
+3,mercredi,Jus de fruits 1L,Boissons,35,35000,28000,7000
+3,mercredi,Gaz domestique 6kg,Energies,4,16000,15200,800
+3,mercredi,Papier toilette 4rouleaux,Hygiènes,20,20000,16000,4000
+3,mercredi,Serviettes hygiéniques,Hygiènes,9,6300,5400,900
+3,mercredi,Conserves importées(légumes...) boîte,Conserves,2,1800,1600,200
+3,mercredi,Pain(baguette) pièce,Boulangerie,18,2700,1890,810
+3,mercredi,Pain de mie 500g,Boulangerie,12,12000,10800,1200
+3,mercredi,Biscuits paquet,Epicerie,4,2000,1600,400
+4,jeudi,Riz local 5kg,Céréales,2,5000,4200,800
+4,jeudi,Riz importé 5kg,Céréales,84,252000,226800,25200
+4,jeudi,Lait UHT 1L,Produits laitiers,29,23200,21750,1450
+4,jeudi,Lait concentré sucré 400g,Produits laitiers,37,27750,24050,3700
+4,jeudi,Huile végétale 1L,Huiles,10,12000,10000,2000
+4,jeudi,Huile de palme 1L,Huiles,14,18200,15400,2800
+4,jeudi,Huile d'arachide 1L,Huiles,12,19200,15600,3600
+4,jeudi,Tomate fraîche 1kg,Légumes,12,9600,7200,2400
+4,jeudi,Poulet entier 1.5kg,Viandes,17,76500,68000,8500
+4,jeudi,Haricot blanc 2kg,Légumineuses,14,33600,28000,5600
+4,jeudi,Lait en poudre 0.4kg,Produits laitiers,40,120000,100000,20000
+4,jeudi,Eau minérale 1.5L,Boissons,46,23000,18400,4600
+4,jeudi,Jus de fruits 1L,Boissons,10,10000,8000,2000
+4,jeudi,Gaz domestique 6kg,Energies,5,20000,19000,1000
+4,jeudi,Papier toilette 4rouleaux,Hygiènes,11,11000,8800,2200
+4,jeudi,Serviettes hygiéniques,Hygiènes,3,2100,1800,300
+4,jeudi,Conserves importées(légumes...) boîte,Conserves,2,1800,1600,200
+4,jeudi,Pain(baguette) pièce,Boulangerie,2,300,210,90
+4,jeudi,Pain de mie 500g,Boulangerie,10,10000,9000,1000
+4,jeudi,Biscuits paquet,Epicerie,15,7500,6000,1500
+5,vendredi,Riz local 5kg,Céréales,10,25000,21000,4000
+5,vendredi,Riz importé 5kg,Céréales,59,177000,159300,17700
+5,vendredi,Lait UHT 1L,Produits laitiers,48,38400,36000,2400
+5,vendredi,Lait concentré sucré 400g,Produits laitiers,34,25500,22100,3400
+5,vendredi,Huile végétale 1L,Huiles,81,97200,81000,16200
+5,vendredi,Huile de palme 1L,Huiles,44,57200,48400,8800
+5,vendredi,Huile d'arachide 1L,Huiles,71,113600,92300,21300
+5,vendredi,Tomate fraîche 1kg,Légumes,7,5600,4200,1400
+5,vendredi,Poulet entier 1.5kg,Viandes,41,184500,164000,20500
+5,vendredi,Haricot blanc 2kg,Légumineuses,3,7200,6000,1200
+5,vendredi,Lait en poudre 0.4kg,Produits laitiers,14,42000,35000,7000
+5,vendredi,Eau minérale 1.5L,Boissons,105,52500,42000,10500
+5,vendredi,Jus de fruits 1L,Boissons,2,2000,1600,400
+5,vendredi,Gaz domestique 6kg,Energies,5,20000,19000,1000
+5,vendredi,Papier toilette 4rouleaux,Hygiènes,12,12000,9600,2400
+5,vendredi,Serviettes hygiéniques,Hygiènes,8,5600,4800,800
+5,vendredi,Conserves importées(légumes...) boîte,Conserves,0,0,0,0
+5,vendredi,Pain(baguette) pièce,Boulangerie,6,900,630,270
+5,vendredi,Pain de mie 500g,Boulangerie,36,36000,32400,3600
+5,vendredi,Biscuits paquet,Epicerie,20,10000,8000,2000
+6,samedi,Riz local 5kg,Céréales,27,67500,56700,10800
+6,samedi,Riz importé 5kg,Céréales,127,381000,342900,38100
+6,samedi,Lait UHT 1L,Produits laitiers,50,40000,37500,2500
+6,samedi,Lait concentré sucré 400g,Produits laitiers,117,87750,76050,11700
+6,samedi,Huile végétale 1L,Huiles,36,43200,36000,7200
+6,samedi,Huile de palme 1L,Huiles,33,42900,36300,6600
+6,samedi,Huile d'arachide 1L,Huiles,17,27200,22100,5100
+6,samedi,Tomate fraîche 1kg,Légumes,7,5600,4200,1400
+6,samedi,Poulet entier 1.5kg,Viandes,71,319500,284000,35500
+6,samedi,Haricot blanc 2kg,Légumineuses,34,81600,68000,13600
+6,samedi,Lait en poudre 0.4kg,Produits laitiers,33,99000,82500,16500
+6,samedi,Eau minérale 1.5L,Boissons,149,74500,59600,14900
+6,samedi,Jus de fruits 1L,Boissons,54,54000,43200,10800
+6,samedi,Gaz domestique 6kg,Energies,12,48000,45600,2400
+6,samedi,Papier toilette 4rouleaux,Hygiènes,23,23000,18400,4600
+6,samedi,Serviettes hygiéniques,Hygiènes,7,4900,4200,700
+6,samedi,Conserves importées(légumes...) boîte,Conserves,2,1800,1600,200
+6,samedi,Pain(baguette) pièce,Boulangerie,16,2400,1680,720
+6,samedi,Pain de mie 500g,Boulangerie,31,31000,27900,3100
+6,samedi,Biscuits paquet,Epicerie,5,2500,2000,500
+7,dimanche,Riz local 5kg,Céréales,48,120000,100800,19200
+7,dimanche,Riz importé 5kg,Céréales,6,18000,16200,1800
+7,dimanche,Lait UHT 1L,Produits laitiers,14,11200,10500,700
+7,dimanche,Lait concentré sucré 400g,Produits laitiers,19,14250,12350,1900
+7,dimanche,Huile végétale 1L,Huiles,80,96000,80000,16000
+7,dimanche,Huile de palme 1L,Huiles,10,13000,11000,2000
+7,dimanche,Huile d'arachide 1L,Huiles,87,139200,113100,26100
+7,dimanche,Tomate fraîche 1kg,Légumes,13,10400,7800,2600
+7,dimanche,Poulet entier 1.5kg,Viandes,8,36000,32000,4000
+7,dimanche,Haricot blanc 2kg,Légumineuses,24,57600,48000,9600
+7,dimanche,Lait en poudre 0.4kg,Produits laitiers,24,72000,60000,12000
+7,dimanche,Eau minérale 1.5L,Boissons,76,38000,30400,7600
+7,dimanche,Jus de fruits 1L,Boissons,29,29000,23200,5800
+7,dimanche,Gaz domestique 6kg,Energies,8,32000,30400,1600
+7,dimanche,Papier toilette 4rouleaux,Hygiènes,8,8000,6400,1600
+7,dimanche,Serviettes hygiéniques,Hygiènes,17,11900,10200,1700
+7,dimanche,Conserves importées(légumes...) boîte,Conserves,6,5400,4800,600
+7,dimanche,Pain(baguette) pièce,Boulangerie,0,0,0,0
+7,dimanche,Pain de mie 500g,Boulangerie,43,43000,38700,4300
+7,dimanche,Biscuits paquet,Epicerie,7,3500,2800,700
+8,lundi,Riz local 5kg,Céréales,34,85000,71400,13600
+8,lundi,Riz importé 5kg,Céréales,34,102000,91800,10200
+8,lundi,Lait UHT 1L,Produits laitiers,49,39200,36750,2450
+8,lundi,Lait concentré sucré 400g,Produits laitiers,43,32250,27950,4300
+8,lundi,Huile végétale 1L,Huiles,14,16800,14000,2800
+8,lundi,Huile de palme 1L,Huiles,18,23400,19800,3600
+8,lundi,Huile d'arachide 1L,Huiles,55,88000,71500,16500
+8,lundi,Tomate fraîche 1kg,Légumes,5,4000,3000,1000
+8,lundi,Poulet entier 1.5kg,Viandes,29,130500,116000,14500
+8,lundi,Haricot blanc 2kg,Légumineuses,0,0,0,0
+8,lundi,Lait en poudre 0.4kg,Produits laitiers,16,48000,40000,8000
+8,lundi,Eau minérale 1.5L,Boissons,64,32000,25600,6400
+8,lundi,Jus de fruits 1L,Boissons,11,11000,8800,2200
+8,lundi,Gaz domestique 6kg,Energies,8,32000,30400,1600
+8,lundi,Papier toilette 4rouleaux,Hygiènes,3,3000,2400,600
+8,lundi,Serviettes hygiéniques,Hygiènes,10,7000,6000,1000
+8,lundi,Conserves importées(légumes...) boîte,Conserves,2,1800,1600,200
+8,lundi,Pain(baguette) pièce,Boulangerie,16,2400,1680,720
+8,lundi,Pain de mie 500g,Boulangerie,12,12000,10800,1200
+8,lundi,Biscuits paquet,Epicerie,4,2000,1600,400
+9,mardi,Riz local 5kg,Céréales,23,57500,48300,9200
+9,mardi,Riz importé 5kg,Céréales,20,60000,54000,6000
+9,mardi,Lait UHT 1L,Produits laitiers,34,27200,25500,1700
+9,mardi,Lait concentré sucré 400g,Produits laitiers,67,50250,43550,6700
+9,mardi,Huile végétale 1L,Huiles,0,0,0,0
+9,mardi,Huile de palme 1L,Huiles,38,49400,41800,7600
+9,mardi,Huile d'arachide 1L,Huiles,41,65600,53300,12300
+9,mardi,Tomate fraîche 1kg,Légumes,15,12000,9000,3000
+9,mardi,Poulet entier 1.5kg,Viandes,1,4500,4000,500
+9,mardi,Haricot blanc 2kg,Légumineuses,3,7200,6000,1200
+9,mardi,Lait en poudre 0.4kg,Produits laitiers,23,69000,57500,11500
+9,mardi,Eau minérale 1.5L,Boissons,39,19500,15600,3900
+9,mardi,Jus de fruits 1L,Boissons,15,15000,12000,3000
+9,mardi,Gaz domestique 6kg,Energies,0,0,0,0
+9,mardi,Papier toilette 4rouleaux,Hygiènes,7,7000,5600,1400
+9,mardi,Serviettes hygiéniques,Hygiènes,9,6300,5400,900
+9,mardi,Conserves importées(légumes...) boîte,Conserves,0,0,0,0
+9,mardi,Pain(baguette) pièce,Boulangerie,2,300,210,90
+9,mardi,Pain de mie 500g,Boulangerie,31,31000,27900,3100
+9,mardi,Biscuits paquet,Epicerie,26,13000,10400,2600
+10,mercredi,Riz local 5kg,Céréales,4,10000,8400,1600
+10,mercredi,Riz importé 5kg,Céréales,68,204000,183600,20400
+10,mercredi,Lait UHT 1L,Produits laitiers,16,12800,12000,800
+10,mercredi,Lait concentré sucré 400g,Produits laitiers,16,12000,10400,1600
+10,mercredi,Huile végétale 1L,Huiles,84,100800,84000,16800
+10,mercredi,Huile de palme 1L,Huiles,30,39000,33000,6000
+10,mercredi,Huile d'arachide 1L,Huiles,70,112000,91000,21000
+10,mercredi,Tomate fraîche 1kg,Légumes,5,4000,3000,1000
+10,mercredi,Poulet entier 1.5kg,Viandes,16,72000,64000,8000
+10,mercredi,Haricot blanc 2kg,Légumineuses,16,38400,32000,6400
+10,mercredi,Lait en poudre 0.4kg,Produits laitiers,38,114000,95000,19000
+10,mercredi,Eau minérale 1.5L,Boissons,54,27000,21600,5400
+10,mercredi,Jus de fruits 1L,Boissons,13,13000,10400,2600
+10,mercredi,Gaz domestique 6kg,Energies,8,32000,30400,1600
+10,mercredi,Papier toilette 4rouleaux,Hygiènes,22,22000,17600,4400
+10,mercredi,Serviettes hygiéniques,Hygiènes,3,2100,1800,300
+10,mercredi,Conserves importées(légumes...) boîte,Conserves,2,1800,1600,200
+10,mercredi,Pain(baguette) pièce,Boulangerie,12,1800,1260,540
+10,mercredi,Pain de mie 500g,Boulangerie,23,23000,20700,2300
+10,mercredi,Biscuits paquet,Epicerie,28,14000,11200,2800
+11,jeudi,Riz local 5kg,Céréales,33,82500,69300,13200
+11,jeudi,Riz importé 5kg,Céréales,57,171000,153900,17100
+11,jeudi,Lait UHT 1L,Produits laitiers,15,12000,11250,750
+11,jeudi,Lait concentré sucré 400g,Produits laitiers,31,23250,20150,3100
+11,jeudi,Huile végétale 1L,Huiles,28,33600,28000,5600
+11,jeudi,Huile de palme 1L,Huiles,4,5200,4400,800
+11,jeudi,Huile d'arachide 1L,Huiles,43,68800,55900,12900
+11,jeudi,Tomate fraîche 1kg,Légumes,0,0,0,0
+11,jeudi,Poulet entier 1.5kg,Viandes,37,166500,148000,18500
+11,jeudi,Haricot blanc 2kg,Légumineuses,17,40800,34000,6800
+11,jeudi,Lait en poudre 0.4kg,Produits laitiers,14,42000,35000,7000
+11,jeudi,Eau minérale 1.5L,Boissons,75,37500,30000,7500
+11,jeudi,Jus de fruits 1L,Boissons,14,14000,11200,2800
+11,jeudi,Gaz domestique 6kg,Energies,0,0,0,0
+11,jeudi,Papier toilette 4rouleaux,Hygiènes,2,2000,1600,400
+11,jeudi,Serviettes hygiéniques,Hygiènes,11,7700,6600,1100
+11,jeudi,Conserves importées(légumes...) boîte,Conserves,0,0,0,0
+11,jeudi,Pain(baguette) pièce,Boulangerie,7,1050,735,315
+11,jeudi,Pain de mie 500g,Boulangerie,4,4000,3600,400
+11,jeudi,Biscuits paquet,Epicerie,2,1000,800,200
+12,vendredi,Riz local 5kg,Céréales,55,137500,115500,22000
+12,vendredi,Riz importé 5kg,Céréales,42,126000,113400,12600
+12,vendredi,Lait UHT 1L,Produits laitiers,9,7200,6750,450
+12,vendredi,Lait concentré sucré 400g,Produits laitiers,65,48750,42250,6500
+12,vendredi,Huile végétale 1L,Huiles,30,36000,30000,6000
+12,vendredi,Huile de palme 1L,Huiles,17,22100,18700,3400
+12,vendredi,Huile d'arachide 1L,Huiles,85,136000,110500,25500
+12,vendredi,Tomate fraîche 1kg,Légumes,15,12000,9000,3000
+12,vendredi,Poulet entier 1.5kg,Viandes,27,121500,108000,13500
+12,vendredi,Haricot blanc 2kg,Légumineuses,8,19200,16000,3200
+12,vendredi,Lait en poudre 0.4kg,Produits laitiers,46,138000,115000,23000
+12,vendredi,Eau minérale 1.5L,Boissons,73,36500,29200,7300
+12,vendredi,Jus de fruits 1L,Boissons,36,36000,28800,7200
+12,vendredi,Gaz domestique 6kg,Energies,7,28000,26600,1400
+12,vendredi,Papier toilette 4rouleaux,Hygiènes,7,7000,5600,1400
+12,vendredi,Serviettes hygiéniques,Hygiènes,15,10500,9000,1500
+12,vendredi,Conserves importées(légumes...) boîte,Conserves,3,2700,2400,300
+12,vendredi,Pain(baguette) pièce,Boulangerie,6,900,630,270
+12,vendredi,Pain de mie 500g,Boulangerie,6,6000,5400,600
+12,vendredi,Biscuits paquet,Epicerie,6,3000,2400,600
+13,samedi,Riz local 5kg,Céréales,55,137500,115500,22000
+13,samedi,Riz importé 5kg,Céréales,90,270000,243000,27000
+13,samedi,Lait UHT 1L,Produits laitiers,54,43200,40500,2700
+13,samedi,Lait concentré sucré 400g,Produits laitiers,105,78750,68250,10500
+13,samedi,Huile végétale 1L,Huiles,119,142800,119000,23800
+13,samedi,Huile de palme 1L,Huiles,6,7800,6600,1200
+13,samedi,Huile d'arachide 1L,Huiles,86,137600,111800,25800
+13,samedi,Tomate fraîche 1kg,Légumes,20,16000,12000,4000
+13,samedi,Poulet entier 1.5kg,Viandes,82,369000,328000,41000
+13,samedi,Haricot blanc 2kg,Légumineuses,6,14400,12000,2400
+13,samedi,Lait en poudre 0.4kg,Produits laitiers,7,21000,17500,3500
+13,samedi,Eau minérale 1.5L,Boissons,103,51500,41200,10300
+13,samedi,Jus de fruits 1L,Boissons,43,43000,34400,8600
+13,samedi,Gaz domestique 6kg,Energies,3,12000,11400,600
+13,samedi,Papier toilette 4rouleaux,Hygiènes,15,15000,12000,3000
+13,samedi,Serviettes hygiéniques,Hygiènes,6,4200,3600,600
+13,samedi,Conserves importées(légumes...) boîte,Conserves,3,2700,2400,300
+13,samedi,Pain(baguette) pièce,Boulangerie,17,2550,1785,765
+13,samedi,Pain de mie 500g,Boulangerie,28,28000,25200,2800
+13,samedi,Biscuits paquet,Epicerie,8,4000,3200,800
+14,dimanche,Riz local 5kg,Céréales,27,67500,56700,10800
+14,dimanche,Riz importé 5kg,Céréales,23,69000,62100,6900
+14,dimanche,Lait UHT 1L,Produits laitiers,35,28000,26250,1750
+14,dimanche,Lait concentré sucré 400g,Produits laitiers,59,44250,38350,5900
+14,dimanche,Huile végétale 1L,Huiles,31,37200,31000,6200
+14,dimanche,Huile de palme 1L,Huiles,55,71500,60500,11000
+14,dimanche,Huile d'arachide 1L,Huiles,9,14400,11700,2700
+14,dimanche,Tomate fraîche 1kg,Légumes,14,11200,8400,2800
+14,dimanche,Poulet entier 1.5kg,Viandes,70,315000,280000,35000
+14,dimanche,Haricot blanc 2kg,Légumineuses,6,14400,12000,2400
+14,dimanche,Lait en poudre 0.4kg,Produits laitiers,3,9000,7500,1500
+14,dimanche,Eau minérale 1.5L,Boissons,83,41500,33200,8300
+14,dimanche,Jus de fruits 1L,Boissons,34,34000,27200,6800
+14,dimanche,Gaz domestique 6kg,Energies,0,0,0,0
+14,dimanche,Papier toilette 4rouleaux,Hygiènes,2,2000,1600,400
+14,dimanche,Serviettes hygiéniques,Hygiènes,7,4900,4200,700
+14,dimanche,Conserves importées(légumes...) boîte,Conserves,1,900,800,100
+14,dimanche,Pain(baguette) pièce,Boulangerie,13,1950,1365,585
+14,dimanche,Pain de mie 500g,Boulangerie,31,31000,27900,3100
+14,dimanche,Biscuits paquet,Epicerie,30,15000,12000,3000
+15,lundi,Riz local 5kg,Céréales,13,32500,27300,5200
+15,lundi,Riz importé 5kg,Céréales,51,153000,137700,15300
+15,lundi,Lait UHT 1L,Produits laitiers,3,2400,2250,150
+15,lundi,Lait concentré sucré 400g,Produits laitiers,21,15750,13650,2100
+15,lundi,Huile végétale 1L,Huiles,48,57600,48000,9600
+15,lundi,Huile de palme 1L,Huiles,0,0,0,0
+15,lundi,Huile d'arachide 1L,Huiles,49,78400,63700,14700
+15,lundi,Tomate fraîche 1kg,Légumes,8,6400,4800,1600
+15,lundi,Poulet entier 1.5kg,Viandes,29,130500,116000,14500
+15,lundi,Haricot blanc 2kg,Légumineuses,9,21600,18000,3600
+15,lundi,Lait en poudre 0.4kg,Produits laitiers,27,81000,67500,13500
+15,lundi,Eau minérale 1.5L,Boissons,71,35500,28400,7100
+15,lundi,Jus de fruits 1L,Boissons,31,31000,24800,6200
+15,lundi,Gaz domestique 6kg,Energies,2,8000,7600,400
+15,lundi,Papier toilette 4rouleaux,Hygiènes,6,6000,4800,1200
+15,lundi,Serviettes hygiéniques,Hygiènes,4,2800,2400,400
+15,lundi,Conserves importées(légumes...) boîte,Conserves,1,900,800,100
+15,lundi,Pain(baguette) pièce,Boulangerie,1,150,105,45
+15,lundi,Pain de mie 500g,Boulangerie,3,3000,2700,300
+15,lundi,Biscuits paquet,Epicerie,23,11500,9200,2300
+16,mardi,Riz local 5kg,Céréales,20,50000,42000,8000
+16,mardi,Riz importé 5kg,Céréales,7,21000,18900,2100
+16,mardi,Lait UHT 1L,Produits laitiers,3,2400,2250,150
+16,mardi,Lait concentré sucré 400g,Produits laitiers,74,55500,48100,7400
+16,mardi,Huile végétale 1L,Huiles,61,73200,61000,12200
+16,mardi,Huile de palme 1L,Huiles,32,41600,35200,6400
+16,mardi,Huile d'arachide 1L,Huiles,20,32000,26000,6000
+16,mardi,Tomate fraîche 1kg,Légumes,1,800,600,200
+16,mardi,Poulet entier 1.5kg,Viandes,32,144000,128000,16000
+16,mardi,Haricot blanc 2kg,Légumineuses,2,4800,4000,800
+16,mardi,Lait en poudre 0.4kg,Produits laitiers,11,33000,27500,5500
+16,mardi,Eau minérale 1.5L,Boissons,8,4000,3200,800
+16,mardi,Jus de fruits 1L,Boissons,38,38000,30400,7600
+16,mardi,Gaz domestique 6kg,Energies,1,4000,3800,200
+16,mardi,Papier toilette 4rouleaux,Hygiènes,7,7000,5600,1400
+16,mardi,Serviettes hygiéniques,Hygiènes,6,4200,3600,600
+16,mardi,Conserves importées(légumes...) boîte,Conserves,0,0,0,0
+16,mardi,Pain(baguette) pièce,Boulangerie,7,1050,735,315
+16,mardi,Pain de mie 500g,Boulangerie,2,2000,1800,200
+16,mardi,Biscuits paquet,Epicerie,19,9500,7600,1900
+17,mercredi,Riz local 5kg,Céréales,5,12500,10500,2000
+17,mercredi,Riz importé 5kg,Céréales,53,159000,143100,15900
+17,mercredi,Lait UHT 1L,Produits laitiers,40,32000,30000,2000
+17,mercredi,Lait concentré sucré 400g,Produits laitiers,33,24750,21450,3300
+17,mercredi,Huile végétale 1L,Huiles,26,31200,26000,5200
+17,mercredi,Huile de palme 1L,Huiles,42,54600,46200,8400
+17,mercredi,Huile d'arachide 1L,Huiles,40,64000,52000,12000
+17,mercredi,Tomate fraîche 1kg,Légumes,7,5600,4200,1400
+17,mercredi,Poulet entier 1.5kg,Viandes,16,72000,64000,8000
+17,mercredi,Haricot blanc 2kg,Légumineuses,12,28800,24000,4800
+17,mercredi,Lait en poudre 0.4kg,Produits laitiers,8,24000,20000,4000
+17,mercredi,Eau minérale 1.5L,Boissons,85,42500,34000,8500
+17,mercredi,Jus de fruits 1L,Boissons,41,41000,32800,8200
+17,mercredi,Gaz domestique 6kg,Energies,4,16000,15200,800
+17,mercredi,Papier toilette 4rouleaux,Hygiènes,14,14000,11200,2800
+17,mercredi,Serviettes hygiéniques,Hygiènes,5,3500,3000,500
+17,mercredi,Conserves importées(légumes...) boîte,Conserves,0,0,0,0
+17,mercredi,Pain(baguette) pièce,Boulangerie,0,0,0,0
+17,mercredi,Pain de mie 500g,Boulangerie,29,29000,26100,2900
+17,mercredi,Biscuits paquet,Epicerie,6,3000,2400,600
+18,jeudi,Riz local 5kg,Céréales,4,10000,8400,1600
+18,jeudi,Riz importé 5kg,Céréales,68,204000,183600,20400
+18,jeudi,Lait UHT 1L,Produits laitiers,27,21600,20250,1350
+18,jeudi,Lait concentré sucré 400g,Produits laitiers,64,48000,41600,6400
+18,jeudi,Huile végétale 1L,Huiles,33,39600,33000,6600
+18,jeudi,Huile de palme 1L,Huiles,8,10400,8800,1600
+18,jeudi,Huile d'arachide 1L,Huiles,44,70400,57200,13200
+18,jeudi,Tomate fraîche 1kg,Légumes,2,1600,1200,400
+18,jeudi,Poulet entier 1.5kg,Viandes,15,67500,60000,7500
+18,jeudi,Haricot blanc 2kg,Légumineuses,11,26400,22000,4400
+18,jeudi,Lait en poudre 0.4kg,Produits laitiers,18,54000,45000,9000
+18,jeudi,Eau minérale 1.5L,Boissons,20,10000,8000,2000
+18,jeudi,Jus de fruits 1L,Boissons,28,28000,22400,5600
+18,jeudi,Gaz domestique 6kg,Energies,8,32000,30400,1600
+18,jeudi,Papier toilette 4rouleaux,Hygiènes,22,22000,17600,4400
+18,jeudi,Serviettes hygiéniques,Hygiènes,4,2800,2400,400
+18,jeudi,Conserves importées(légumes...) boîte,Conserves,4,3600,3200,400
+18,jeudi,Pain(baguette) pièce,Boulangerie,16,2400,1680,720
+18,jeudi,Pain de mie 500g,Boulangerie,0,0,0,0
+18,jeudi,Biscuits paquet,Epicerie,19,9500,7600,1900
+19,vendredi,Riz local 5kg,Céréales,42,105000,88200,16800
+19,vendredi,Riz importé 5kg,Céréales,13,39000,35100,3900
+19,vendredi,Lait UHT 1L,Produits laitiers,17,13600,12750,850
+19,vendredi,Lait concentré sucré 400g,Produits laitiers,33,24750,21450,3300
+19,vendredi,Huile végétale 1L,Huiles,14,16800,14000,2800
+19,vendredi,Huile de palme 1L,Huiles,6,7800,6600,1200
+19,vendredi,Huile d'arachide 1L,Huiles,70,112000,91000,21000
+19,vendredi,Tomate fraîche 1kg,Légumes,4,3200,2400,800
+19,vendredi,Poulet entier 1.5kg,Viandes,34,153000,136000,17000
+19,vendredi,Haricot blanc 2kg,Légumineuses,18,43200,36000,7200
+19,vendredi,Lait en poudre 0.4kg,Produits laitiers,38,114000,95000,19000
+19,vendredi,Eau minérale 1.5L,Boissons,26,13000,10400,2600
+19,vendredi,Jus de fruits 1L,Boissons,45,45000,36000,9000
+19,vendredi,Gaz domestique 6kg,Energies,5,20000,19000,1000
+19,vendredi,Papier toilette 4rouleaux,Hygiènes,6,6000,4800,1200
+19,vendredi,Serviettes hygiéniques,Hygiènes,8,5600,4800,800
+19,vendredi,Conserves importées(légumes...) boîte,Conserves,4,3600,3200,400
+19,vendredi,Pain(baguette) pièce,Boulangerie,15,2250,1575,675
+19,vendredi,Pain de mie 500g,Boulangerie,16,16000,14400,1600
+19,vendredi,Biscuits paquet,Epicerie,3,1500,1200,300
+20,samedi,Riz local 5kg,Céréales,11,27500,23100,4400
+20,samedi,Riz importé 5kg,Céréales,108,324000,291600,32400
+20,samedi,Lait UHT 1L,Produits laitiers,35,28000,26250,1750
+20,samedi,Lait concentré sucré 400g,Produits laitiers,11,8250,7150,1100
+20,samedi,Huile végétale 1L,Huiles,0,0,0,0
+20,samedi,Huile de palme 1L,Huiles,42,54600,46200,8400
+20,samedi,Huile d'arachide 1L,Huiles,98,156800,127400,29400
+20,samedi,Tomate fraîche 1kg,Légumes,4,3200,2400,800
+20,samedi,Poulet entier 1.5kg,Viandes,81,364500,324000,40500
+20,samedi,Haricot blanc 2kg,Légumineuses,16,38400,32000,6400
+20,samedi,Lait en poudre 0.4kg,Produits laitiers,20,60000,50000,10000
+20,samedi,Eau minérale 1.5L,Boissons,113,56500,45200,11300
+20,samedi,Jus de fruits 1L,Boissons,70,70000,56000,14000
+20,samedi,Gaz domestique 6kg,Energies,13,52000,49400,2600
+20,samedi,Papier toilette 4rouleaux,Hygiènes,35,35000,28000,7000
+20,samedi,Serviettes hygiéniques,Hygiènes,0,0,0,0
+20,samedi,Conserves importées(légumes...) boîte,Conserves,1,900,800,100
+20,samedi,Pain(baguette) pièce,Boulangerie,2,300,210,90
+20,samedi,Pain de mie 500g,Boulangerie,60,60000,54000,6000
+20,samedi,Biscuits paquet,Epicerie,44,22000,17600,4400
+21,dimanche,Riz local 5kg,Céréales,57,142500,119700,22800
+21,dimanche,Riz importé 5kg,Céréales,19,57000,51300,5700
+21,dimanche,Lait UHT 1L,Produits laitiers,69,55200,51750,3450
+21,dimanche,Lait concentré sucré 400g,Produits laitiers,4,3000,2600,400
+21,dimanche,Huile végétale 1L,Huiles,106,127200,106000,21200
+21,dimanche,Huile de palme 1L,Huiles,23,29900,25300,4600
+21,dimanche,Huile d'arachide 1L,Huiles,74,118400,96200,22200
+21,dimanche,Tomate fraîche 1kg,Légumes,17,13600,10200,3400
+21,dimanche,Poulet entier 1.5kg,Viandes,18,81000,72000,9000
+21,dimanche,Haricot blanc 2kg,Légumineuses,27,64800,54000,10800
+21,dimanche,Lait en poudre 0.4kg,Produits laitiers,8,24000,20000,4000
+21,dimanche,Eau minérale 1.5L,Boissons,5,2500,2000,500
+21,dimanche,Jus de fruits 1L,Boissons,19,19000,15200,3800
+21,dimanche,Gaz domestique 6kg,Energies,5,20000,19000,1000
+21,dimanche,Papier toilette 4rouleaux,Hygiènes,28,28000,22400,5600
+21,dimanche,Serviettes hygiéniques,Hygiènes,1,700,600,100
+21,dimanche,Conserves importées(légumes...) boîte,Conserves,2,1800,1600,200
+21,dimanche,Pain(baguette) pièce,Boulangerie,6,900,630,270
+21,dimanche,Pain de mie 500g,Boulangerie,43,43000,38700,4300
+21,dimanche,Biscuits paquet,Epicerie,15,7500,6000,1500
+22,lundi,Riz local 5kg,Céréales,6,15000,12600,2400
+22,lundi,Riz importé 5kg,Céréales,45,135000,121500,13500
+22,lundi,Lait UHT 1L,Produits laitiers,49,39200,36750,2450
+22,lundi,Lait concentré sucré 400g,Produits laitiers,71,53250,46150,7100
+22,lundi,Huile végétale 1L,Huiles,52,62400,52000,10400
+22,lundi,Huile de palme 1L,Huiles,39,50700,42900,7800
+22,lundi,Huile d'arachide 1L,Huiles,19,30400,24700,5700
+22,lundi,Tomate fraîche 1kg,Légumes,7,5600,4200,1400
+22,lundi,Poulet entier 1.5kg,Viandes,10,45000,40000,5000
+22,lundi,Haricot blanc 2kg,Légumineuses,5,12000,10000,2000
+22,lundi,Lait en poudre 0.4kg,Produits laitiers,26,78000,65000,13000
+22,lundi,Eau minérale 1.5L,Boissons,3,1500,1200,300
+22,lundi,Jus de fruits 1L,Boissons,11,11000,8800,2200
+22,lundi,Gaz domestique 6kg,Energies,5,20000,19000,1000
+22,lundi,Papier toilette 4rouleaux,Hygiènes,13,13000,10400,2600
+22,lundi,Serviettes hygiéniques,Hygiènes,12,8400,7200,1200
+22,lundi,Conserves importées(légumes...) boîte,Conserves,1,900,800,100
+22,lundi,Pain(baguette) pièce,Boulangerie,8,1200,840,360
+22,lundi,Pain de mie 500g,Boulangerie,10,10000,9000,1000
+22,lundi,Biscuits paquet,Epicerie,25,12500,10000,2500
+23,mardi,Riz local 5kg,Céréales,6,15000,12600,2400
+23,mardi,Riz importé 5kg,Céréales,48,144000,129600,14400
+23,mardi,Lait UHT 1L,Produits laitiers,55,44000,41250,2750
+23,mardi,Lait concentré sucré 400g,Produits laitiers,4,3000,2600,400
+23,mardi,Huile végétale 1L,Huiles,60,72000,60000,12000
+23,mardi,Huile de palme 1L,Huiles,14,18200,15400,2800
+23,mardi,Huile d'arachide 1L,Huiles,25,40000,32500,7500
+23,mardi,Tomate fraîche 1kg,Légumes,14,11200,8400,2800
+23,mardi,Poulet entier 1.5kg,Viandes,22,99000,88000,11000
+23,mardi,Haricot blanc 2kg,Légumineuses,9,21600,18000,3600
+23,mardi,Lait en poudre 0.4kg,Produits laitiers,14,42000,35000,7000
+23,mardi,Eau minérale 1.5L,Boissons,28,14000,11200,2800
+23,mardi,Jus de fruits 1L,Boissons,1,1000,800,200
+23,mardi,Gaz domestique 6kg,Energies,3,12000,11400,600
+23,mardi,Papier toilette 4rouleaux,Hygiènes,12,12000,9600,2400
+23,mardi,Serviettes hygiéniques,Hygiènes,5,3500,3000,500
+23,mardi,Conserves importées(légumes...) boîte,Conserves,2,1800,1600,200
+23,mardi,Pain(baguette) pièce,Boulangerie,2,300,210,90
+23,mardi,Pain de mie 500g,Boulangerie,17,17000,15300,1700
+23,mardi,Biscuits paquet,Epicerie,11,5500,4400,1100
+24,mercredi,Riz local 5kg,Céréales,41,102500,86100,16400
+24,mercredi,Riz importé 5kg,Céréales,65,195000,175500,19500
+24,mercredi,Lait UHT 1L,Produits laitiers,51,40800,38250,2550
+24,mercredi,Lait concentré sucré 400g,Produits laitiers,86,64500,55900,8600
+24,mercredi,Huile végétale 1L,Huiles,68,81600,68000,13600
+24,mercredi,Huile de palme 1L,Huiles,21,27300,23100,4200
+24,mercredi,Huile d'arachide 1L,Huiles,3,4800,3900,900
+24,mercredi,Tomate fraîche 1kg,Légumes,3,2400,1800,600
+24,mercredi,Poulet entier 1.5kg,Viandes,16,72000,64000,8000
+24,mercredi,Haricot blanc 2kg,Légumineuses,5,12000,10000,2000
+24,mercredi,Lait en poudre 0.4kg,Produits laitiers,37,111000,92500,18500
+24,mercredi,Eau minérale 1.5L,Boissons,33,16500,13200,3300
+24,mercredi,Jus de fruits 1L,Boissons,2,2000,1600,400
+24,mercredi,Gaz domestique 6kg,Energies,1,4000,3800,200
+24,mercredi,Papier toilette 4rouleaux,Hygiènes,19,19000,15200,3800
+24,mercredi,Serviettes hygiéniques,Hygiènes,6,4200,3600,600
+24,mercredi,Conserves importées(légumes...) boîte,Conserves,2,1800,1600,200
+24,mercredi,Pain(baguette) pièce,Boulangerie,10,1500,1050,450
+24,mercredi,Pain de mie 500g,Boulangerie,27,27000,24300,2700
+24,mercredi,Biscuits paquet,Epicerie,7,3500,2800,700
+25,jeudi,Riz local 5kg,Céréales,24,60000,50400,9600
+25,jeudi,Riz importé 5kg,Céréales,73,219000,197100,21900
+25,jeudi,Lait UHT 1L,Produits laitiers,24,19200,18000,1200
+25,jeudi,Lait concentré sucré 400g,Produits laitiers,32,24000,20800,3200
+25,jeudi,Huile végétale 1L,Huiles,5,6000,5000,1000
+25,jeudi,Huile de palme 1L,Huiles,45,58500,49500,9000
+25,jeudi,Huile d'arachide 1L,Huiles,55,88000,71500,16500
+25,jeudi,Tomate fraîche 1kg,Légumes,0,0,0,0
+25,jeudi,Poulet entier 1.5kg,Viandes,33,148500,132000,16500
+25,jeudi,Haricot blanc 2kg,Légumineuses,25,60000,50000,10000
+25,jeudi,Lait en poudre 0.4kg,Produits laitiers,34,102000,85000,17000
+25,jeudi,Eau minérale 1.5L,Boissons,87,43500,34800,8700
+25,jeudi,Jus de fruits 1L,Boissons,42,42000,33600,8400
+25,jeudi,Gaz domestique 6kg,Energies,3,12000,11400,600
+25,jeudi,Papier toilette 4rouleaux,Hygiènes,11,11000,8800,2200
+25,jeudi,Serviettes hygiéniques,Hygiènes,6,4200,3600,600
+25,jeudi,Conserves importées(légumes...) boîte,Conserves,0,0,0,0
+25,jeudi,Pain(baguette) pièce,Boulangerie,10,1500,1050,450
+25,jeudi,Pain de mie 500g,Boulangerie,20,20000,18000,2000
+25,jeudi,Biscuits paquet,Epicerie,7,3500,2800,700
+26,vendredi,Riz local 5kg,Céréales,46,115000,96600,18400
+26,vendredi,Riz importé 5kg,Céréales,38,114000,102600,11400
+26,vendredi,Lait UHT 1L,Produits laitiers,64,51200,48000,3200
+26,vendredi,Lait concentré sucré 400g,Produits laitiers,39,29250,25350,3900
+26,vendredi,Huile végétale 1L,Huiles,85,102000,85000,17000
+26,vendredi,Huile de palme 1L,Huiles,26,33800,28600,5200
+26,vendredi,Huile d'arachide 1L,Huiles,41,65600,53300,12300
+26,vendredi,Tomate fraîche 1kg,Légumes,12,9600,7200,2400
+26,vendredi,Poulet entier 1.5kg,Viandes,37,166500,148000,18500
+26,vendredi,Haricot blanc 2kg,Légumineuses,8,19200,16000,3200
+26,vendredi,Lait en poudre 0.4kg,Produits laitiers,12,36000,30000,6000
+26,vendredi,Eau minérale 1.5L,Boissons,53,26500,21200,5300
+26,vendredi,Jus de fruits 1L,Boissons,42,42000,33600,8400
+26,vendredi,Gaz domestique 6kg,Energies,6,24000,22800,1200
+26,vendredi,Papier toilette 4rouleaux,Hygiènes,21,21000,16800,4200
+26,vendredi,Serviettes hygiéniques,Hygiènes,5,3500,3000,500
+26,vendredi,Conserves importées(légumes...) boîte,Conserves,4,3600,3200,400
+26,vendredi,Pain(baguette) pièce,Boulangerie,18,2700,1890,810
+26,vendredi,Pain de mie 500g,Boulangerie,19,19000,17100,1900
+26,vendredi,Biscuits paquet,Epicerie,25,12500,10000,2500
+27,samedi,Riz local 5kg,Céréales,70,175000,147000,28000
+27,samedi,Riz importé 5kg,Céréales,0,0,0,0
+27,samedi,Lait UHT 1L,Produits laitiers,38,30400,28500,1900
+27,samedi,Lait concentré sucré 400g,Produits laitiers,73,54750,47450,7300
+27,samedi,Huile végétale 1L,Huiles,53,63600,53000,10600
+27,samedi,Huile de palme 1L,Huiles,55,71500,60500,11000
+27,samedi,Huile d'arachide 1L,Huiles,100,160000,130000,30000
+27,samedi,Tomate fraîche 1kg,Légumes,18,14400,10800,3600
+27,samedi,Poulet entier 1.5kg,Viandes,77,346500,308000,38500
+27,samedi,Haricot blanc 2kg,Légumineuses,41,98400,82000,16400
+27,samedi,Lait en poudre 0.4kg,Produits laitiers,41,123000,102500,20500
+27,samedi,Eau minérale 1.5L,Boissons,119,59500,47600,11900
+27,samedi,Jus de fruits 1L,Boissons,56,56000,44800,11200
+27,samedi,Gaz domestique 6kg,Energies,14,56000,53200,2800
+27,samedi,Papier toilette 4rouleaux,Hygiènes,13,13000,10400,2600
+27,samedi,Serviettes hygiéniques,Hygiènes,16,11200,9600,1600
+27,samedi,Conserves importées(légumes...) boîte,Conserves,7,6300,5600,700
+27,samedi,Pain(baguette) pièce,Boulangerie,25,3750,2625,1125
+27,samedi,Pain de mie 500g,Boulangerie,57,57000,51300,5700
+27,samedi,Biscuits paquet,Epicerie,50,25000,20000,5000
+28,dimanche,Riz local 5kg,Céréales,47,117500,98700,18800
+28,dimanche,Riz importé 5kg,Céréales,21,63000,56700,6300
+28,dimanche,Lait UHT 1L,Produits laitiers,84,67200,63000,4200
+28,dimanche,Lait concentré sucré 400g,Produits laitiers,10,7500,6500,1000
+28,dimanche,Huile végétale 1L,Huiles,36,43200,36000,7200
+28,dimanche,Huile de palme 1L,Huiles,32,41600,35200,6400
+28,dimanche,Huile d'arachide 1L,Huiles,84,134400,109200,25200
+28,dimanche,Tomate fraîche 1kg,Légumes,20,16000,12000,4000
+28,dimanche,Poulet entier 1.5kg,Viandes,42,189000,168000,21000
+28,dimanche,Haricot blanc 2kg,Légumineuses,5,12000,10000,2000
+28,dimanche,Lait en poudre 0.4kg,Produits laitiers,52,156000,130000,26000
+28,dimanche,Eau minérale 1.5L,Boissons,96,48000,38400,9600
+28,dimanche,Jus de fruits 1L,Boissons,15,15000,12000,3000
+28,dimanche,Gaz domestique 6kg,Energies,10,40000,38000,2000
+28,dimanche,Papier toilette 4rouleaux,Hygiènes,9,9000,7200,1800
+28,dimanche,Serviettes hygiéniques,Hygiènes,7,4900,4200,700
+28,dimanche,Conserves importées(légumes...) boîte,Conserves,6,5400,4800,600
+28,dimanche,Pain(baguette) pièce,Boulangerie,6,900,630,270
+28,dimanche,Pain de mie 500g,Boulangerie,9,9000,8100,900
+28,dimanche,Biscuits paquet,Epicerie,1,500,400,100
+29,lundi,Riz local 5kg,Céréales,2,5000,4200,800
+29,lundi,Riz importé 5kg,Céréales,31,93000,83700,9300
+29,lundi,Lait UHT 1L,Produits laitiers,30,24000,22500,1500
+29,lundi,Lait concentré sucré 400g,Produits laitiers,78,58500,50700,7800
+29,lundi,Huile végétale 1L,Huiles,9,10800,9000,1800
+29,lundi,Huile de palme 1L,Huiles,29,37700,31900,5800
+29,lundi,Huile d'arachide 1L,Huiles,53,84800,68900,15900
+29,lundi,Tomate fraîche 1kg,Légumes,6,4800,3600,1200
+29,lundi,Poulet entier 1.5kg,Viandes,45,202500,180000,22500
+29,lundi,Haricot blanc 2kg,Légumineuses,22,52800,44000,8800
+29,lundi,Lait en poudre 0.4kg,Produits laitiers,24,72000,60000,12000
+29,lundi,Eau minérale 1.5L,Boissons,63,31500,25200,6300
+29,lundi,Jus de fruits 1L,Boissons,25,25000,20000,5000
+29,lundi,Gaz domestique 6kg,Energies,3,12000,11400,600
+29,lundi,Papier toilette 4rouleaux,Hygiènes,4,4000,3200,800
+29,lundi,Serviettes hygiéniques,Hygiènes,10,7000,6000,1000
+29,lundi,Conserves importées(légumes...) boîte,Conserves,0,0,0,0
+29,lundi,Pain(baguette) pièce,Boulangerie,3,450,315,135
+29,lundi,Pain de mie 500g,Boulangerie,27,27000,24300,2700
+29,lundi,Biscuits paquet,Epicerie,7,3500,2800,700
+30,mardi,Riz local 5kg,Céréales,11,27500,23100,4400
+30,mardi,Riz importé 5kg,Céréales,66,198000,178200,19800
+30,mardi,Lait UHT 1L,Produits laitiers,29,23200,21750,1450
+30,mardi,Lait concentré sucré 400g,Produits laitiers,6,4500,3900,600
+30,mardi,Huile végétale 1L,Huiles,71,85200,71000,14200
+30,mardi,Huile de palme 1L,Huiles,15,19500,16500,3000
+30,mardi,Huile d'arachide 1L,Huiles,15,24000,19500,4500
+30,mardi,Tomate fraîche 1kg,Légumes,14,11200,8400,2800
+30,mardi,Poulet entier 1.5kg,Viandes,8,36000,32000,4000
+30,mardi,Haricot blanc 2kg,Légumineuses,14,33600,28000,5600
+30,mardi,Lait en poudre 0.4kg,Produits laitiers,33,99000,82500,16500
+30,mardi,Eau minérale 1.5L,Boissons,71,35500,28400,7100
+30,mardi,Jus de fruits 1L,Boissons,38,38000,30400,7600
+30,mardi,Gaz domestique 6kg,Energies,5,20000,19000,1000
+30,mardi,Papier toilette 4rouleaux,Hygiènes,14,14000,11200,2800
+30,mardi,Serviettes hygiéniques,Hygiènes,9,6300,5400,900
+30,mardi,Conserves importées(légumes...) boîte,Conserves,4,3600,3200,400
+30,mardi,Pain(baguette) pièce,Boulangerie,13,1950,1365,585
+30,mardi,Pain de mie 500g,Boulangerie,28,28000,25200,2800
+30,mardi,Biscuits paquet,Epicerie,28,14000,11200,2800
