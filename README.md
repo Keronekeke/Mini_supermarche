@@ -63,9 +63,42 @@ les coûts s'ajoutent.
 
 ![Bénéfice par produit](benefice_par_produit.png)
 
+## Version 4 : gestion de stock
+On part de la demande simulée (version 3) et on cherche, pour chaque produit,
+le stock à mettre en rayon chaque matin qui maximise le bénéfice.
+
+**Produits périssables** (tomate, baguette) : un invendu est jeté, donc il
+coûte son prix d'achat. Perdre une vente ne coûte que la marge.
+
+| Produit | Meilleur stock | Bénéfice avec stock | Bénéfice sans limite (v3) | Part perdue |
+|---|---|---|---|---|
+| Tomate | 4 kg/jour | 12 000 | 56 200 | 78,6 % |
+| Baguette | 6 par jour | 2 700 | 12 285 | 78,0 % |
+
+Le meilleur stock est inférieur à la demande moyenne (environ 9 par jour) :
+jeter coûte plus cher que manquer une vente.
+
+**Conserves** (pas de péremption) : un invendu reste en rayon, il coûte
+seulement un frais de stockage par boîte et par jour (hypothèse).
+
+| Frais de stockage | Meilleur stock | Bénéfice | Part perdue |
+|---|---|---|---|
+| 2 FCFA | 7 | 5 904 | 4,8 % |
+| 20 FCFA | 4 | 4 200 | 32,3 % |
+| 50 FCFA | 2 | 2 850 | 54,0 % |
+
+Les conserves perdent beaucoup moins que les produits périssables, mais leur
+avantage dépend du coût de stockage, qui est une hypothèse à mesurer dans un
+vrai magasin.
+
+**Limites** : un seul stock par matin, livraison immédiate, aucune revente
+à prix réduit, et le coût d'un client déçu n'est pas compté.
+
 ## Vérification
 Total de la version 1 recoupé avec trois méthodes (boucles Python, pandas,
 requêtes SQL avec sqlite3) : résultat identique.
 
 ## Suite prévue
-Gestion de stock (ruptures, péremption) et optimisation des commandes.
+Relier la prévision par jour de la semaine à la gestion du stock (un stock
+différent chaque jour, testé sur des jours inconnus), puis construire un
+tableau de bord réunissant CA, bénéfice, prévision et stock.
