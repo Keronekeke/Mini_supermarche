@@ -95,8 +95,14 @@ vrai magasin.
 à prix réduit, et le coût d'un client déçu n'est pas compté.
 
 ## Vérification
-Total de la version 1 recoupé avec trois méthodes (boucles Python, pandas,
-requêtes SQL avec sqlite3) : résultat identique.
+- **Version 1** : total recoupé avec trois méthodes (boucles Python, pandas,
+  requêtes SQL avec sqlite3), résultat identique.
+- **Version 3** : même graine aléatoire que la version 2, donc même chiffre
+  d'affaires, seuls les coûts s'ajoutent.
+- **Version 2** : la prévision est testée sur des jours inconnus (22 à 30) et
+  comparée à une prévision naïve.
+- **Version 4** : calculs de stock vérifiés à la main sur des cas simples, et
+  meilleur stock cohérent avec la théorie (centile de la demande).
 
 ## Suite prévue
 Relier la prévision par jour de la semaine à la gestion du stock (un stock
